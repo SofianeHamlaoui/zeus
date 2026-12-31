@@ -19,6 +19,7 @@ Each [release](https://github.com/SofianeHamlaoui/zeus/releases) has the same fi
 zeus pair https://your-vault.example.com --name laptop    # once, then scan the code
 zeus set project/NAME                                     # type a value, hidden
 zeus import -p project --write .env API_KEY DB_PASSWORD   # or move them out of a .env
+zeus scan ~/projects                                      # find every .env and move its secrets (preview; --write applies)
 zeus run -f .env -- npm start                             # your phone asks, the app starts
 ```
 
